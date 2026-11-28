@@ -1,0 +1,9 @@
+{
+  "name": "Khabar — family note from the hospital bed",
+  "short_name": "Khabar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#0e5e52",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

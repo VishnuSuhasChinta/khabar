@@ -1,0 +1,12 @@
+services:
+  khabar:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+      - LLM_MODEL=${LLM_MODEL:-sarvam-105b}
+    volumes:
+      - khabar-data:/data
+volumes:
+  khabar-data:

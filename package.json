@@ -1,0 +1,13 @@
+{
+  "name": "khabar",
+  "version": "1.0.0",
+  "description": "Khabar: the family's running voice note from the hospital bed",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
